@@ -1,5 +1,4 @@
-<img alt="Felix Savedra — Vedra Research" src="assets/banner.svg" width="100%">
-<img alt="Projects — Vedra Research" src="assets/projects.svg" width="100%">
+<img alt="Felix Savedra — Vedra Research. Projects: Mars Base Survival Game, Vela — Cancer Research Tool, Vero — Wealth Management CLI, Orbital Mechanics Engine, Red Bull Racing F1 Performance Analytics" src="assets/banner.svg" width="100%">
 
 <img src="assets/rule.svg" width="100%" alt="">
 
@@ -19,7 +18,7 @@
 </td>
 <td width="30%" align="right">
 
-<img src="assets/stats.svg" height="60" alt="260 contributions">
+<img src="assets/stats.svg" height="60" alt="246 contributions">
 
 </td>
 </tr>
