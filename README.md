@@ -18,7 +18,7 @@
 </td>
 <td width="30%" align="right">
 
-<img src="assets/stats.svg" height="60" alt="246 contributions">
+<img src="assets/stats.svg" height="60" alt="262 contributions">
 
 </td>
 </tr>
